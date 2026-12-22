@@ -63,14 +63,55 @@
             <button onclick="getCustomerName()">Enter Customer Name</button>
             <p id="popupResult"></p>
         </section>
-        <section id="menu">
-            <h2>6.Food menu</h2>
-            <div class="food-container" id="foodMenu"></div>
-            <h2>Shopping Cart</h2>
-            <div id="cart"></div>
-            <h3 id="bill"></h3>
-            <button onclick="placeOrder()">place Order</button>
-        </section>
+        \<!-- Food Menu Section -->
+    <section id="food-menu">
+    <h2>Our Food Menu</h2>
+    <p>Choose your favourite food items!</p>
+
+    <div class="food-container">
+
+        <div class="food-card">
+            <h3>Veg Fried Rice</h3>
+            <p>Price: ₹80</p>
+            <button onclick="addToCart('Veg Fried Rice', 80)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="food-card">
+            <h3>Chicken Biryani</h3>
+            <p>Price: ₹150</p>
+            <button onclick="addToCart('Chicken Biryani', 150)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="food-card">
+            <h3>Masala Dosa</h3>
+            <p>Price: ₹60</p>
+            <button onclick="addToCart('Masala Dosa', 60)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="food-card">
+            <h3>Sandwich</h3>
+            <p>Price: ₹50</p>
+            <button onclick="addToCart('Sandwich', 50)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="food-card">
+            <h3>Fresh Juice</h3>
+            <p>Price: ₹40</p>
+            <button onclick="addToCart('Fresh Juice', 40)">
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+    </section>
         <footer>
             <p>@ 2026 Campus Ordering System</p>
         </footer>
